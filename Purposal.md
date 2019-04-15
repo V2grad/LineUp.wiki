@@ -1,4 +1,5 @@
-##HandsUp
+## HandsUp
+
 Version 1 - Spring 2019
 
 ## Overview
